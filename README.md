@@ -1,6 +1,6 @@
 # 📄 Life Sciences Research Article Insight Extractor
 
-A GenAI-powered application that analyzes Life Sciences research papers using the Gemini API.
+A GenAI-powered application that analyzes Life Sciences research papers using the Groq API.
 
 ### Features
 
@@ -11,7 +11,7 @@ A GenAI-powered application that analyzes Life Sciences research papers using th
 
 ### Tech Stack
 
-Python • Streamlit • Gemini API • PyMuPDF
+Python • Streamlit • Groq API • PyMuPDF
 
 ### Run the Project
 
@@ -20,4 +20,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Create .env file and add Gemini API key
+Create .env file and add Groq API key
